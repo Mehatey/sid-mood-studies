@@ -1,0 +1,9 @@
+# Sid Mood Studies
+
+Public original-code library, not the private personal reference workbench.
+
+Read catalog.json for study IDs, limitations, categories and paths. Fetch each standalone HTML for complete runnable MIT source. All studies are experiments, not Sid-approved preferences. Preserve license and attribution.
+
+Working principles: artifact first; quiet navigation; minimal text; four-point spacing; coherent material and light; no generic slogans or decorative UI. Unconventional composition must remain usable. Inspect exact reference states. Do not invent preferences or approvals. Run local preview, inspect rendered desktop and phone, test keyboard/touch/reduced motion/overflow, capture evidence. Build success is not visual QA. Grade with evidence and mark untested behavior unverified. Preserve ongoing goals and handoffs.
+
+Shared state: ?study=ID&value=0..100&x=0..1&y=0..1. Copy and download bake this state into standalone HTML.
